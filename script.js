@@ -376,7 +376,7 @@ async function executeTeachAI() {
     }
 
     clearInterval(funnyInterval); document.getElementById('loadingOverlay').style.display = 'none';
-    document.getElementById('loadingSubtext').innerText = "This usually takes 5-15 seconds.";
+    document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you lay off!";
     renderRubric(); 
     if (newRulesCount > 0) {
         alert(`Success! The AI extracted ${newRulesCount} new rules from the batch.\n\nTotal rules stored: ${currentRubric.learnedRules.length}\n\nDon't forget to click 'Save Template' in Setup to save this knowledge!`);
