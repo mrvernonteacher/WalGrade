@@ -376,7 +376,7 @@ async function executeTeachAI() {
     }
 
     clearInterval(funnyInterval); document.getElementById('loadingOverlay').style.display = 'none';
-    document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you lay off!";
+    document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you, so lay off!";
     renderRubric(); 
     if (newRulesCount > 0) {
         alert(`Success! The AI extracted ${newRulesCount} new rules from the batch.\n\nTotal rules stored: ${currentRubric.learnedRules.length}\n\nDon't forget to click 'Save Template' in Setup to save this knowledge!`);
@@ -476,7 +476,7 @@ function init() {
             await processSingleBatchFile(files[i]);
         }
         clearInterval(funnyInterval); document.getElementById('loadingOverlay').style.display = 'none';
-        document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you lay off!"; document.getElementById('loadingText').innerText = "AI is processing...";
+        document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you, so lay off!"; document.getElementById('loadingText').innerText = "AI is processing...";
         alert(`Batch Complete! ${files.length} reports saved to your folder.`);
     });
 }
