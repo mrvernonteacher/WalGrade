@@ -476,7 +476,7 @@ function init() {
             await processSingleBatchFile(files[i]);
         }
         clearInterval(funnyInterval); document.getElementById('loadingOverlay').style.display = 'none';
-        document.getElementById('loadingSubtext').innerText = "This usually takes 5-15 seconds."; document.getElementById('loadingText').innerText = "AI is processing...";
+        document.getElementById('loadingSubtext').innerText = "This may take a few seconds....or minutes....hey I'm doing your work for you lay off!"; document.getElementById('loadingText').innerText = "AI is processing...";
         alert(`Batch Complete! ${files.length} reports saved to your folder.`);
     });
 }
